@@ -14,7 +14,7 @@ class Restaurant{
 	long restaurantContact;
 }
 
-public class FactoryMethd {
+public class FactoryMethod {
 	static Scanner sc=new Scanner(System.in);
 	//factory method 
 	static Restaurant setRestaurantDetails() {
