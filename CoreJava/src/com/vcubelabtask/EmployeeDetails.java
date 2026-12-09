@@ -12,16 +12,13 @@ public class EmployeeDetails {
 		e1.EmployeeInfo();
 		EmployeeDetails e2=new EmployeeDetails("Rahul",20000);
 		e2.EmployeeInfo();
-
 	}
 	EmployeeDetails(){
 		System.out.println("no-arg constructor");
 		EmployeeName="Ravi";
 		Salary=10000;
 		this("unknown");
-		
 	}
-	
 	EmployeeDetails(String EmployeeName){
 		System.out.println("One arg constructor");
 		this(EmployeeName,10000);
@@ -30,8 +27,6 @@ public class EmployeeDetails {
 		System.out.println("Two arg constructor");
 		this.EmployeeName=EmployeeName;
 		this.Salary=Salary;
-		
-	
 	}
 	void EmployeeInfo() {
 		System.out.println("EmployeeName: "+EmployeeName);
@@ -39,6 +34,4 @@ public class EmployeeDetails {
 		System.out.println("CompanyName :"+CompanyName);
 		System.out.println("----------------------------------");
 	}
-	
-
 }
